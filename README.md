@@ -1,6 +1,6 @@
 # Steropes (STRO)
 
-[![Steropes launch video](docs/video.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Steropes launch video](docs/video.jpg)](https://youtu.be/WaeIYcYPGPs)
 
 Steropes is a small SHA-256 coin I built so my Bitaxes, and other home miners, have a chain of their own to mine. It's a hobby coin. It's not for sale and it's not an investment.
 
